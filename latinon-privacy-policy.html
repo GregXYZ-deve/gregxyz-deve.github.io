@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności LatinON</title>
+<meta name="description" content="Polityka prywatności aplikacji LatinON na Androida.">
+<style>
+  :root {
+    --ink: #17233b;
+    --ink-soft: #48557a;
+    --ink-faint: #7c88a8;
+    --paper: #f6f8fc;
+    --paper-raised: #ffffff;
+    --line: #dde3f0;
+    --accent: #2f6fed;
+    --accent-cyan: #00b8d4;
+    --accent-soft: #e8eefd;
+    --focus: #2f6fed;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e8ecf7;
+      --ink-soft: #b3bcd8;
+      --ink-faint: #7c88a8;
+      --paper: #0f1524;
+      --paper-raised: #161e33;
+      --line: #2a3350;
+      --accent: #6f9bff;
+      --accent-cyan: #35d6f0;
+      --accent-soft: #1b2646;
+      --focus: #6f9bff;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --ink: #e8ecf7;
+    --ink-soft: #b3bcd8;
+    --ink-faint: #7c88a8;
+    --paper: #0f1524;
+    --paper-raised: #161e33;
+    --line: #2a3350;
+    --accent: #6f9bff;
+    --accent-cyan: #35d6f0;
+    --accent-soft: #1b2646;
+    --focus: #6f9bff;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Source Sans 3", "Segoe UI", -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 3px;
+  }
+
+  .page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 4.5rem 1.5rem 6rem;
+  }
+
+  .mark {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .mark-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-cyan) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-family: "Spectral", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+  }
+
+  .mark-name {
+    font-family: "Spectral", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: var(--ink-soft);
+  }
+
+  h1 {
+    font-family: "Spectral", Georgia, serif;
+    font-weight: 600;
+    font-size: 2.15rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin: 0 0 0.6rem;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+
+  .updated {
+    font-size: 0.88rem;
+    color: var(--ink-faint);
+    margin: 0 0 3rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lede {
+    font-size: 1rem;
+    color: var(--ink-soft);
+    border-left: 3px solid var(--accent-soft);
+    padding-left: 1rem;
+    margin: 0 0 3.25rem;
+  }
+
+  h2 {
+    font-family: "Spectral", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: var(--ink);
+    margin: 3rem 0 1rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--line);
+    text-wrap: balance;
+  }
+
+  section:first-of-type h2 { margin-top: 0; padding-top: 0; border-top: none; }
+
+  p { margin: 0 0 1.1rem; max-width: 62ch; color: var(--ink); }
+  p:last-child { margin-bottom: 0; }
+
+  strong { font-weight: 600; }
+
+  code {
+    font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    font-size: 0.86em;
+    background: var(--accent-soft);
+    color: var(--ink-soft);
+    padding: 0.12em 0.4em;
+    border-radius: 4px;
+  }
+
+  .card {
+    background: var(--paper-raised);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.3rem 1.5rem;
+    margin: 0 0 1.1rem;
+  }
+
+  .card p:last-child { margin-bottom: 0; }
+
+  .card-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 0.5rem;
+  }
+
+  .consent-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: var(--accent-soft);
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin: 1.1rem 0 0;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+  }
+
+  .consent-note svg { flex-shrink: 0; margin-top: 0.15rem; color: var(--accent); }
+  .consent-note p { margin: 0; color: var(--ink-soft); }
+
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
+    color: var(--ink-faint);
+  }
+
+  footer p { max-width: 100%; color: var(--ink-faint); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .page { animation: rise 0.4s ease-out; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="page">
+  <div class="mark">
+    <div class="mark-badge">L</div>
+    <div class="mark-name">LatinON</div>
+  </div>
+
+  <h1>Polityka prywatności</h1>
+  <p class="updated">Data ostatniej aktualizacji: 26 sierpnia 2026</p>
+
+  <p class="lede">Ta strona opisuje, jakie dane zbiera aplikacja LatinON i na jakich zasadach. Aplikacja nie wymaga konta ani logowania, a Twoje postępy w nauce nigdy nie opuszczają Twojego urządzenia.</p>
+
+  <section>
+    <h2>Kto jest administratorem danych</h2>
+    <div class="card">
+      <p class="card-label">Wydawca</p>
+      <p>GregXYZ &middot; kontakt w sprawach prywatności: <a href="mailto:gregoryxyz20@gmail.com">gregoryxyz20@gmail.com</a></p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Jakie dane zbiera aplikacja</h2>
+    <p><strong>Dane postępu w nauce</strong> (poziom, punkty XP, seria dni, ukończone lekcje) są przechowywane wyłącznie lokalnie na Twoim urządzeniu i nie są wysyłane na żaden serwer. Aplikacja nie wymaga zakładania konta ani logowania.</p>
+    <p><strong>Dane związane z reklamami.</strong> Aplikacja pokazuje reklamy pełnoekranowe po każdej ukończonej lekcji, dostarczane przez Google AdMob. Aby wyświetlić reklamę, AdMob i jego partnerzy reklamowi mogą zbierać identyfikatory urządzenia, przybliżoną lokalizację i inne dane wykorzystywane do doboru i pomiaru skuteczności reklam, zgodnie z <a href="https://policies.google.com/privacy">polityką prywatności Google</a> oraz <a href="https://support.google.com/admob/answer/6128543">zasadami AdMob dotyczącymi danych</a>.</p>
+  </section>
+
+  <section>
+    <h2>Zgoda na reklamy spersonalizowane (RODO/UE)</h2>
+    <p>Jeśli korzystasz z aplikacji w Unii Europejskiej, Europejskim Obszarze Gospodarczym lub Wielkiej Brytanii, przed pokazaniem jakiejkolwiek reklamy aplikacja poprosi Cię o zgodę na przetwarzanie danych do celów reklamowych za pośrednictwem Google User Messaging Platform. Poza tymi regionami żaden formularz się nie pojawia.</p>
+    <div class="consent-note">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2L4 5v6c0 5.2 3.4 9.9 8 11 4.6-1.1 8-5.8 8-11V5l-8-3z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      <p>Zmieniłeś zdanie? Wybór zgody możesz zmienić w każdej chwili w aplikacji: ekran Profil &rarr; sekcja &bdquo;Prywatność&rdquo; &rarr; &bdquo;Zarządzaj zgodą na reklamy&rdquo;.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Uprawnienia aplikacji</h2>
+    <p>Aplikacja prosi jedynie o dostęp do internetu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>), potrzebny do pobierania reklam. Nie żąda dostępu do aparatu, mikrofonu, kontaktów, lokalizacji ani plików.</p>
+  </section>
+
+  <section>
+    <h2>Dzieci</h2>
+    <p>Aplikacja nie jest kierowana specjalnie do dzieci poniżej 13 lat (lub innego lokalnie obowiązującego progu wieku) i nie zbiera świadomie danych osobowych dzieci.</p>
+  </section>
+
+  <section>
+    <h2>Zmiany w polityce</h2>
+    <p>Ta polityka może być aktualizowana wraz z rozwojem aplikacji. Istotne zmiany będą odzwierciedlone datą na górze tej strony.</p>
+  </section>
+
+  <section>
+    <h2>Kontakt</h2>
+    <p>Pytania dotyczące prywatności: <a href="mailto:gregoryxyz20@gmail.com">gregoryxyz20@gmail.com</a>.</p>
+  </section>
+
+  <footer>
+    <p>Niniejszy dokument ma charakter informacyjny i nie stanowi porady prawnej.</p>
+  </footer>
+</div>
+</body>
+</html>
